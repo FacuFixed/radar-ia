@@ -6,6 +6,69 @@ Evolución semanal de la visibilidad de Fixed en Claude, ChatGPT y Gemini. Gener
 
 ---
 
+## 2026-11-30
+
+**Descubrimiento con búsqueda (n=66)** · posición **#2/11** · líder facturando · brecha 2.0 pp de SoV (4 menciones)
+
+| Métrica | Valor (IC 95%) |
+|---|---|
+| Menciona a Fixed | 68.2% (56.2–78.2) |
+| Fixed en top 3 | 68.2% (56.2–78.2) |
+| Recomendado 1º | 19.0% (11.2–30.4) |
+| No elige ninguno | 69.8% (57.6–79.8) |
+| Share of voice UY | 22.2% (17.0–28.4) |
+| Puntaje por posición (0–100) | 56.3 |
+
+Por corrida: #1: menciona 60.6%, SoV 19.8% · #2: menciona 75.8%, SoV 24.5%
+
+**Ranking con búsqueda:** 1. facturando 49 (24%) · **2. fixed 45 (22%)** · 3. biller 24 (12%) · 4. feu 16 (8%) · 5. pymo 15 (7%) · 6. sicfe 15 (7%) · 7. efactura_uy 14 (7%) · 8. uruware 14 (7%) · 9. memory 4 (2%) · 10. zeta 4 (2%) · 11. zureo 3 (1%)
+
+**Ranking sin búsqueda (memoria del modelo), Fixed #— (no aparece):** 1. uruware 44 (27%) · 2. biller 37 (23%) · 3. memory 34 (21%) · 4. zureo 21 (13%) · 5. sicfe 16 (10%) · 6. zeta 7 (4%) · 7. facturando 1 (1%) · 8. efactura_uy 1 (1%)
+
+**Por intención (con búsqueda):**
+
+| Intención | n | Menciona | Top 3 | Top 1 | No elige | SoV | Posición |
+|---|---|---|---|---|---|---|---|
+| Descubrimiento | 66 | 68.2% | 68.2% | 19.0% | 69.8% | 22.2% | #2/11 |
+| Comparación | 18 | 77.8% | 72.2% | 26.7% | 66.7% | 31.1% | #1/7 |
+| Técnico | 30 | 33.3% | 26.7% | 0.0% | 75.9% | 10.1% | #4/14 |
+| Precio | 12 | 83.3% | 83.3% | 0.0% | 40.0% | 20.8% | #3/9 |
+| Marca | 12 | 100.0% | 100.0% | 41.7% | 58.3% | 80.0% | #1/2 |
+| Todas sin marca | 126 | 62.7% | 60.3% | 13.7% | 68.4% | 20.0% | #2/14 |
+
+**Por asistente (descubrimiento):**
+
+| Asistente | Modo | n | Menciona | Top 3 | Top 1 | SoV |
+|---|---|---|---|---|---|---|
+| Claude | con busqueda | 22 | 86.4% (66.7–95.3) | 86.4% | 19.0% | 24.1% |
+| Gemini | con busqueda | 22 | 36.4% (19.7–57.0) | 36.4% | 0.0% | 11.4% |
+| ChatGPT | con busqueda | 22 | 81.8% (61.5–92.7) | 81.8% | 38.1% | 33.3% |
+| Claude | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| Gemini | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| ChatGPT | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+
+**Fuentes citadas (todas sin marca, con búsqueda):** 120 respuestas con citas; citan un dominio de Fixed: 64.2%. Por tipo: tercero 673, competidor 350, propio 176, oficial 105
+
+URLs de Fixed citadas: fixed.uy/facturarConAPI (84) · fixed.uy (49) · developers.fixed.uy (21) · fixed.uy/partners (6) · fixed.uy/&gsessionid=_gQ9pD1LIUyEDz-HPtfZDNESAgeuqaT7py8zn7byJu3_IfD9V0ih_w (5) · developers.fixed.uy/referencia/otros/crear-empresa-prueba (4) · developers.fixed.uy/referencia/ventas/crear-venta (3) · fixed.uy/&gsessionid=WRPmiV_7Dkxesuk430XhPwHSw9N-wQXnvvhSqpGYr6Vn6Zpyc25WbQ (1) · developers.fixed.uy/primeros-pasos/credenciales (1) · developers.fixed.uy/referencia/compras/consultar-cfe-recibidos (1) · developers.fixed.uy/conceptos/idempotencia (1)
+
+**Exactitud sobre Fixed (sin marca, 79 respuestas que lo nombran):** incorrecto 5 · correcto no registrado 63 · no verificable 59
+- ❌ (Claude, pru_03) Según el FAQ, la API no requiere configurar webhooks; la respuesta lo presenta como limitación, pero el dato de referencia es que Fixed no tiene webhooks (a noviembre 2026)
+- ❌ (ChatGPT, cat_02) Programa Partner a $980 + IVA por mes por cliente.
+- ❌ (ChatGPT, dev_01) El precio partner publicado de Fixed es $980 + IVA/mes, lo que contradice el Plan API de $1.480 + IVA por mes.
+- ❌ (Gemini, mar_03) Fixed no tiene un plan API con precio fijo mensual (el precio del Plan API es de $1.480 + IVA)
+- ❌ (Gemini, mar_03) Fixed requiere envío completo de datos del receptor (no lo contradice el dato de referencia, ver no_verificable)
+Omisiones más frecuentes: lider (79), idempotencia (56), homologacion (47), documentacion (47), precio (40), sandbox (33)
+
+**Exactitud sobre Fixed (preguntas de marca, 12 respuestas que lo nombran):** incorrecto 3 · correcto no registrado 28 · no verificable 31
+- ❌ (Gemini, mar_01) El precio con beneficio fiscal DGI es $966 UYU/mes
+- ❌ (Gemini, mar_01) El precio regular del Plan API es de $1.480 UYU/mes, pero la respuesta indica que el precio es $1.480 UYU/mes sin mencionar IVA, contradiciendo que son $1.480 + IVA.
+- ❌ (Gemini, mar_01) La respuesta afirma que existe un precio con Beneficio Fiscal de $966 UYU/mes, lo que no figura en los datos de referencia y contradice el precio público único.
+Omisiones más frecuentes: lider (12), idempotencia (9), documentacion (6), precio (4), sandbox (3), homologacion (3)
+
+_Config: 23 preguntas, 2 corridas, modos con_busqueda, sin_busqueda, juez claude-haiku-5-5 v2. Modelos: claude-sonnet-5-5, gemini-3.6-flash, gpt-5.5-2026-04-23._
+
+---
+
 ## 2026-11-23
 
 **Descubrimiento con búsqueda (n=66)** · posición **#2/11** · líder facturando · brecha 4.9 pp de SoV (11 menciones)
