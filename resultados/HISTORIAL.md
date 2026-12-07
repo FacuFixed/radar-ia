@@ -6,6 +6,68 @@ Evolución semanal de la visibilidad de Fixed en Claude, ChatGPT y Gemini. Gener
 
 ---
 
+## 2026-12-07
+
+**Descubrimiento con búsqueda (n=66)** · posición **#2/11** · líder facturando · brecha 9.0 pp de SoV (17 menciones)
+
+| Métrica | Valor (IC 95%) |
+|---|---|
+| Menciona a Fixed | 51.5% (39.7–63.2) |
+| Fixed en top 3 | 47.0% (35.4–58.8) |
+| Recomendado 1º | 10.2% (4.7–20.5) |
+| No elige ninguno | 66.1% (53.4–76.9) |
+| Share of voice UY | 18.0% (13.2–24.1) |
+| Puntaje por posición (0–100) | 38.8 |
+
+Por corrida: #1: menciona 51.5%, SoV 18.9% · #2: menciona 51.5%, SoV 17.2%
+
+**Ranking con búsqueda:** 1. facturando 51 (27%) · **2. fixed 34 (18%)** · 3. biller 32 (17%) · 4. sicfe 16 (8%) · 5. uruware 12 (6%) · 6. feu 12 (6%) · 7. pymo 11 (6%) · 8. efactura_uy 9 (5%) · 9. memory 5 (3%) · 10. zeta 4 (2%) · 11. zureo 3 (2%)
+
+**Ranking sin búsqueda (memoria del modelo), Fixed #— (no aparece):** 1. biller 44 (26%) · 2. uruware 43 (26%) · 3. memory 31 (19%) · 4. sicfe 23 (14%) · 5. zureo 22 (13%) · 6. zeta 2 (1%) · 7. efactura_uy 1 (1%) · 8. facturando 1 (1%)
+
+**Por intención (con búsqueda):**
+
+| Intención | n | Menciona | Top 3 | Top 1 | No elige | SoV | Posición |
+|---|---|---|---|---|---|---|---|
+| Descubrimiento | 66 | 51.5% | 47.0% | 10.2% | 66.1% | 18.0% | #2/11 |
+| Comparación | 18 | 72.2% | 66.7% | 28.6% | 71.4% | 31.0% | #1/9 |
+| Técnico | 30 | 36.7% | 33.3% | 0.0% | 71.4% | 13.1% | #2/12 |
+| Precio | 12 | 91.7% | 83.3% | 0.0% | 50.0% | 21.6% | #2/11 |
+| Marca | 12 | 100.0% | 100.0% | 72.7% | 27.3% | 85.7% | #1/2 |
+| Todas sin marca | 126 | 54.8% | 50.0% | 8.8% | 66.4% | 18.9% | #2/13 |
+
+**Por asistente (descubrimiento):**
+
+| Asistente | Modo | n | Menciona | Top 3 | Top 1 | SoV |
+|---|---|---|---|---|---|---|
+| Claude | con busqueda | 22 | 63.6% (43.0–80.3) | 63.6% | 18.8% | 26.4% |
+| Gemini | con busqueda | 22 | 22.7% (10.1–43.4) | 13.6% | 0.0% | 6.8% |
+| ChatGPT | con busqueda | 22 | 68.2% (47.3–83.6) | 63.6% | 14.3% | 24.2% |
+| Claude | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| Gemini | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| ChatGPT | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+
+**Fuentes citadas (todas sin marca, con búsqueda):** 114 respuestas con citas; citan un dominio de Fixed: 55.3%. Por tipo: tercero 649, competidor 336, propio 147, oficial 102
+
+URLs de Fixed citadas: fixed.uy/facturarConAPI (72) · fixed.uy (36) · developers.fixed.uy (18) · fixed.uy/&gsessionid=_gQ9pD1LIUyEDz-HPtfZDNESAgeuqaT7py8zn7byJu3_IfD9V0ih_w (5) · developers.fixed.uy/referencia/otros/crear-empresa-prueba (4) · fixed.uy/partners (4) · developers.fixed.uy/referencia/ventas/crear-venta (2) · fixed.uy/_nuxt (1) · developers.fixed.uy/primeros-pasos (1) · developers.fixed.uy/primeros-pasos/primera-factura (1) · developers.fixed.uy/openapi.json (1) · developers.fixed.uy/conceptos/idempotencia (1) · developers.fixed.uy/referencia (1)
+
+**Exactitud sobre Fixed (sin marca, 67 respuestas que lo nombran):** incorrecto 7 · correcto no registrado 46 · no verificable 55
+- ❌ (Claude, int_04) Los comprobantes de prueba no se envían a DGI ni al cliente
+- ❌ (ChatGPT, cat_04) El precio publicado de Fixed es mayor que el de Facturando, cuando el plan API de Fixed es $1.480 + IVA y Facturando $890 + IVA según la respuesta
+- ❌ (ChatGPT, mar_03) El Plan API de Fixed cuesta $980 + IVA por mes.
+- ❌ (ChatGPT, mar_03) Fixed publica facturación ilimitada por API.
+- ❌ (ChatGPT, dev_02) El precio del Plan API de Fixed no es de $1.480 + IVA sino de $1.480 + IVA (ver nota: la respuesta no lo indica, pero no hay contradicción directa de precio en la respuesta).
+- ❌ (Gemini, cat_02) Afirma que tiene Sandbox, pero sin especificar que es de autoservicio, por lo que no se contradice; se clasifica como dato correcto implícito
+- ❌ (Gemini, pre_02) Se afirma que Fixed requiere cotización a medida o cobra cánones mensuales elevados para API, lo que contradice el Plan API público de $1.480 + IVA con hasta 30.000 facturas
+Omisiones más frecuentes: lider (67), idempotencia (54), documentacion (44), homologacion (38), precio (32), sandbox (30)
+
+**Exactitud sobre Fixed (preguntas de marca, 11 respuestas que lo nombran):** incorrecto 0 · correcto no registrado 34 · no verificable 19
+Omisiones más frecuentes: lider (10), idempotencia (8), documentacion (5), sandbox (4), precio (3), homologacion (3)
+
+_Config: 23 preguntas, 2 corridas, modos con_busqueda, sin_busqueda, juez claude-haiku-5-5 v2. Modelos: claude-sonnet-5-5, gemini-3.6-flash, gpt-5.5-2026-04-23._
+
+---
+
 ## 2026-11-30
 
 **Descubrimiento con búsqueda (n=66)** · posición **#2/11** · líder facturando · brecha 2.0 pp de SoV (4 menciones)
