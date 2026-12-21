@@ -6,6 +6,71 @@ Evolución semanal de la visibilidad de Fixed en Claude, ChatGPT y Gemini. Gener
 
 ---
 
+## 2026-12-21
+
+**Descubrimiento con búsqueda (n=66)** · posición **#2/12** · líder facturando · brecha 1.9 pp de SoV (4 menciones)
+
+| Métrica | Valor (IC 95%) |
+|---|---|
+| Menciona a Fixed | 62.1% (50.1–72.9) |
+| Fixed en top 3 | 59.1% (47.0–70.1) |
+| Recomendado 1º | 13.1% (6.8–23.8) |
+| No elige ninguno | 68.9% (56.4–79.1) |
+| Share of voice UY | 19.7% (14.9–25.6) |
+| Puntaje por posición (0–100) | 46.4 |
+
+Por corrida: #1: menciona 57.6%, SoV 18.6% · #2: menciona 66.7%, SoV 20.8%
+
+**Ranking con búsqueda:** 1. facturando 45 (22%) · **2. fixed 41 (20%)** · 3. biller 31 (15%) · 4. sicfe 20 (10%) · 5. pymo 19 (9%) · 6. uruware 16 (8%) · 7. feu 11 (5%) · 8. efactura_uy 10 (5%) · 9. zureo 6 (3%) · 10. memory 6 (3%) · 11. zeta 2 (1%) · 12. facturalo 1 (0%)
+
+**Ranking sin búsqueda (memoria del modelo), Fixed #— (no aparece):** 1. uruware 43 (28%) · 2. biller 38 (25%) · 3. memory 31 (20%) · 4. zureo 17 (11%) · 5. sicfe 17 (11%) · 6. zeta 6 (4%) · 7. facturando 1 (1%) · 8. factura_express 1 (1%)
+
+**Por intención (con búsqueda):**
+
+| Intención | n | Menciona | Top 3 | Top 1 | No elige | SoV | Posición |
+|---|---|---|---|---|---|---|---|
+| Descubrimiento | 66 | 62.1% | 59.1% | 13.1% | 68.9% | 19.7% | #2/12 |
+| Comparación | 18 | 77.8% | 72.2% | 20.0% | 60.0% | 35.0% | #1/8 |
+| Técnico | 30 | 40.0% | 30.0% | 0.0% | 66.7% | 12.1% | #3/14 |
+| Precio | 12 | 83.3% | 83.3% | 9.1% | 54.5% | 20.0% | #2/11 |
+| Marca | 12 | 100.0% | 100.0% | 58.3% | 41.7% | 85.7% | #1/2 |
+| Todas sin marca | 126 | 61.1% | 56.3% | 10.3% | 65.8% | 19.4% | #2/14 |
+
+**Por asistente (descubrimiento):**
+
+| Asistente | Modo | n | Menciona | Top 3 | Top 1 | SoV |
+|---|---|---|---|---|---|---|
+| Claude | con busqueda | 22 | 72.7% (51.8–86.8) | 72.7% | 16.7% | 26.7% |
+| Gemini | con busqueda | 22 | 31.8% (16.4–52.7) | 22.7% | 0.0% | 8.3% |
+| ChatGPT | con busqueda | 22 | 81.8% (61.5–92.7) | 81.8% | 23.8% | 28.1% |
+| Claude | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| Gemini | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| ChatGPT | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+
+**Fuentes citadas (todas sin marca, con búsqueda):** 117 respuestas con citas; citan un dominio de Fixed: 65.8%. Por tipo: tercero 708, competidor 344, propio 181, oficial 97
+
+URLs de Fixed citadas: fixed.uy/facturarConAPI (96) · fixed.uy (50) · developers.fixed.uy (20) · developers.fixed.uy/referencia/otros/crear-empresa-prueba (3) · developers.fixed.uy/referencia/ventas/crear-venta (3) · fixed.uy/partners (3) · fixed.uy/_nuxt (2) · fixed.uy/software-para-contadores (2) · developers.fixed.uy/conceptos/idempotencia (2)
+
+**Exactitud sobre Fixed (sin marca, 76 respuestas que lo nombran):** incorrecto 9 · correcto no registrado 60 · no verificable 50
+- ❌ (Claude, cat_02) No usa webhooks
+- ❌ (Claude, cat_02) El plan cuesta $1.480 + IVA por mes y $0,1 por CFE excedente, pero la respuesta no contradice estos valores; sin embargo, 'Tiene un punto en contra: no usa webhooks' se clasifica abajo
+- ❌ (Claude, cat_03) La respuesta afirma que el precio por factura excedente es $0,1, lo cual coincide con el dato de referencia, por lo que no es error; no hay contradicciones explícitas
+- ❌ (Claude, pre_02) A 30.000 comprobantes al mes Fixed cuesta unos $0,05 por comprobante
+- ❌ (Claude, mar_02) Parece que no ofrece webhooks, así que habría que hacer polling del estado
+- ❌ (Claude, dev_03) La página de la API muestra $1.480 + IVA por mes, pero no queda claro si cubre un solo RUT o varios
+- ❌ (ChatGPT, dev_01) El Plan API cuesta $890/mes + IVA, no $1.480 + IVA.
+- ❌ (Gemini, pre_01) Comprobante excedente a $0,1 cada uno
+Omisiones más frecuentes: lider (75), idempotencia (59), documentacion (48), precio (42), sandbox (39), homologacion (33)
+
+**Exactitud sobre Fixed (preguntas de marca, 12 respuestas que lo nombran):** incorrecto 2 · correcto no registrado 31 · no verificable 14
+- ❌ (Gemini, mar_01) Precio con Beneficio Fiscal (DGI) de $966 por mes, contradice el precio público de $1.480 + IVA sin otro precio de referencia
+- ❌ (Gemini, mar_01) El precio de lista del Plan API es de $1.480 UYU/mes, pero la respuesta indica que el precio es $1.480 UYU, sin IVA mencionado como incluido, lo cual omite que son sin IVA; el monto base coincide pero se presenta en pesos sin especificar que es por mes más IVA en la afirmación de precio estándar.
+Omisiones más frecuentes: lider (12), idempotencia (10), documentacion (8), homologacion (6), precio (5), sandbox (2)
+
+_Config: 23 preguntas, 2 corridas, modos con_busqueda, sin_busqueda, juez claude-haiku-5-5 v2. Modelos: claude-sonnet-5-5, gemini-3.6-flash, gpt-5.5-2026-04-23._
+
+---
+
 ## 2026-12-15
 
 **Descubrimiento con búsqueda (n=66)** · posición **#2/12** · líder facturando · brecha 7.1 pp de SoV (14 menciones)
