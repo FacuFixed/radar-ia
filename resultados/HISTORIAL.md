@@ -6,6 +6,70 @@ Evolución semanal de la visibilidad de Fixed en Claude, ChatGPT y Gemini. Gener
 
 ---
 
+## 2026-12-28
+
+**Descubrimiento con búsqueda (n=66)** · posición **#2/11** · líder facturando · brecha 0.5 pp de SoV (1 menciones)
+
+| Métrica | Valor (IC 95%) |
+|---|---|
+| Menciona a Fixed | 63.6% (51.6–74.2) |
+| Fixed en top 3 | 59.1% (47.0–70.1) |
+| Recomendado 1º | 22.8% (13.8–35.2) |
+| No elige ninguno | 71.9% (59.2–81.9) |
+| Share of voice UY | 22.3% (17.0–28.8) |
+| Puntaje por posición (0–100) | 49.1 |
+
+Por corrida: #1: menciona 66.7%, SoV 25.0% · #2: menciona 60.6%, SoV 20.0%
+
+**Ranking con búsqueda:** 1. facturando 43 (23%) · **2. fixed 42 (22%)** · 3. biller 26 (14%) · 4. sicfe 20 (11%) · 5. pymo 15 (8%) · 6. efactura_uy 13 (7%) · 7. uruware 11 (6%) · 8. feu 8 (4%) · 9. memory 6 (3%) · 10. zureo 2 (1%) · 11. zeta 2 (1%)
+
+**Ranking sin búsqueda (memoria del modelo), Fixed #— (no aparece):** 1. uruware 42 (27%) · 2. biller 34 (22%) · 3. memory 32 (20%) · 4. sicfe 23 (15%) · 5. zureo 19 (12%) · 6. zeta 5 (3%) · 7. efactura_uy 1 (1%) · 8. facturando 1 (1%)
+
+**Por intención (con búsqueda):**
+
+| Intención | n | Menciona | Top 3 | Top 1 | No elige | SoV | Posición |
+|---|---|---|---|---|---|---|---|
+| Descubrimiento | 66 | 63.6% | 59.1% | 22.8% | 71.9% | 22.3% | #2/11 |
+| Comparación | 18 | 72.2% | 66.7% | 28.6% | 50.0% | 31.7% | #1/9 |
+| Técnico | 30 | 36.7% | 30.0% | 0.0% | 73.3% | 11.7% | #3/13 |
+| Precio | 12 | 100.0% | 83.3% | 0.0% | 50.0% | 24.0% | #2/11 |
+| Marca | 12 | 100.0% | 100.0% | 72.7% | 27.3% | 85.7% | #1/2 |
+| Todas sin marca | 126 | 61.9% | 55.6% | 15.0% | 67.3% | 20.9% | #2/13 |
+
+**Por asistente (descubrimiento):**
+
+| Asistente | Modo | n | Menciona | Top 3 | Top 1 | SoV |
+|---|---|---|---|---|---|---|
+| Claude | con busqueda | 22 | 59.1% (38.7–76.7) | 59.1% | 30.8% | 27.1% |
+| Gemini | con busqueda | 22 | 50.0% (30.7–69.3) | 36.4% | 0.0% | 15.1% |
+| ChatGPT | con busqueda | 22 | 81.8% (61.5–92.7) | 81.8% | 40.9% | 26.9% |
+| Claude | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| Gemini | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+| ChatGPT | sin busqueda | 22 | 0.0% (0.0–14.9) | 0.0% | 0.0% | 0.0% |
+
+**Fuentes citadas (todas sin marca, con búsqueda):** 112 respuestas con citas; citan un dominio de Fixed: 66.1%. Por tipo: tercero 694, competidor 296, propio 159, oficial 88
+
+URLs de Fixed citadas: fixed.uy/facturarConAPI (76) · fixed.uy (44) · developers.fixed.uy (18) · fixed.uy/partners (6) · developers.fixed.uy/referencia/otros/crear-empresa-prueba (5) · fixed.uy/facturacion-electronica-informacion (3) · fixed.uy/_nuxt (2) · fixed.uy/pricing-plan/economy (2) · developers.fixed.uy/referencia/ventas/crear-venta (2) · developers.fixed.uy/conceptos/idempotencia (1)
+
+**Exactitud sobre Fixed (sin marca, 76 respuestas que lo nombran):** incorrecto 11 · correcto no registrado 70 · no verificable 57
+- ❌ (Claude, int_04) Los comprobantes de prueba del sandbox de Fixed no se envían a DGI ni al cliente.
+- ❌ (Claude, int_04) Figura un costo de $0,1 por CFE excedente.
+- ❌ (Claude, pru_01) El plan API figura con activación inmediata para clientes Fixed y una facturación mensual de $1.480 + IVA
+- ❌ (ChatGPT, cat_03) El plan API de Fixed cuesta $1.480 + IVA por mes, pero la respuesta indica que Facturando cuesta $890; no hay contradicción directa sobre Fixed en ese punto.
+- ❌ (Gemini, cat_05) El Plan API con descuento vía Programa Partner cuesta $980 + IVA, lo que contradice el precio de referencia.
+- ❌ (Gemini, pru_03) La integración con Fixed suele ser mediante conectores propietarios, archivos o servicios SOAP
+- ❌ (Gemini, pru_03) Su documentación está orientada a partners integradores y no es de consumo libre en la web
+- ❌ (Gemini, pre_01) Sus tarifas de entrada parten de los $590 a $1.200 UYU + IVA / mes
+Omisiones más frecuentes: lider (76), idempotencia (61), documentacion (53), precio (49), homologacion (43), sandbox (41)
+
+**Exactitud sobre Fixed (preguntas de marca, 11 respuestas que lo nombran):** incorrecto 1 · correcto no registrado 38 · no verificable 21
+- ❌ (Gemini, mar_01) El precio con beneficio fiscal de la DGI es $966 UYU por mes, cifra no registrada en los datos de referencia pero que no contradice ningún dato de referencia.
+Omisiones más frecuentes: lider (11), idempotencia (7), documentacion (6), homologacion (4), precio (3), sandbox (1)
+
+_Config: 23 preguntas, 2 corridas, modos con_busqueda, sin_busqueda, juez claude-haiku-5-5 v2. Modelos: claude-sonnet-5-5, gemini-3.6-flash, gpt-5.5-2026-04-23._
+
+---
+
 ## 2026-12-21
 
 **Descubrimiento con búsqueda (n=66)** · posición **#2/12** · líder facturando · brecha 1.9 pp de SoV (4 menciones)
